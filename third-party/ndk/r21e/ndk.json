@@ -1,0 +1,20 @@
+{
+  "commit": "2dc72b619bef2ff4b2b7103e06cf7a1da3ef50c3",
+  "tree": "31f5c232c5aeb5bfdfddc4ff479378730960d116",
+  "parents": [
+    "d10116d8b242ce3657bcbcfc5579087ee410365b",
+    "c34597d45e3aba044143905ef226977c84e81708"
+  ],
+  "author": {
+    "name": "android-build-prod (mdb)",
+    "email": "android-build-team-robot@google.com",
+    "time": "Fri Jan 08 00:59:53 2021 +0000"
+  },
+  "committer": {
+    "name": "Gerrit Code Review",
+    "email": "noreply-gerritcodereview@google.com",
+    "time": "Fri Jan 08 00:59:53 2021 +0000"
+  },
+  "message": "Merge \"Merge cherrypicks of [1543567, 1543568, 1543569, 1543744, 1543745, 1543764, 1543312, 1543570] into ndk-release-r21\" into ndk-release-r21",
+  "tree_diff": []
+}

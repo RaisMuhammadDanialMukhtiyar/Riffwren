@@ -1,0 +1,71 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+def abi = providers.gradleProperty('riffwrenAbi').getOrElse('arm64-v8a')
+if (!(abi in ['arm64-v8a', 'armeabi-v7a', 'x86', 'x86_64'])) {
+    throw new GradleException("Unknown riffwrenAbi")
+}
+def engine = rootProject.file("engines/libvlc-${abi}.aar")
+def previewDir = layout.buildDirectory.dir("preview/${abi}")
+
+android {
+    namespace 'dev.zoop.player'
+    compileSdk 36
+    sourceSets.main.jniLibs.srcDir previewDir.map { it.dir('libs') }
+    sourceSets.main.assets.srcDir rootProject.file("engines/${abi}/assets")
+    defaultConfig {
+        applicationId 'dev.zoop.player'
+        minSdk 34
+        targetSdk 36
+        versionCode 20
+        versionName '0.1.18'
+        ndk { abiFilters abi }
+    }
+    compileOptions {
+        encoding = "UTF-8"
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes {
+        debug {
+            applicationIdSuffix '.dev'
+            versionNameSuffix '-test'
+        }
+    }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all {
+            // Isolate Robolectric's native graphics across test classes on Windows.
+            forkEvery = System.getProperty('os.name').startsWith('Windows') ? 1 : 4
+            maxHeapSize = '1500m'
+            jvmArgs '--add-opens=java.base/java.io=ALL-UNNAMED'
+            systemProperty 'fixtures', rootProject.file('verification/media').absolutePath
+        }
+    }
+}
+kotlin { jvmToolchain(17) }
+
+dependencies {
+    implementation 'androidx.media3:media3-exoplayer:1.11.1'
+    // The local LibVLC AAR has no Maven descriptor for its DisplayManager dependencies.
+    implementation files(rootProject.file('verification/androidx-runtime.txt').readLines().collect {
+        rootProject.file("dependencies/runtime/${it}")
+    })
+    implementation files(engine)
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16.1'
+}
+
+def bridge = tasks.register('previewBridge', Exec) {
+    workingDir rootProject.projectDir
+    inputs.files(engine, 'src/main/c/preview.c', rootProject.file('verification/native.py'),
+        rootProject.file('verification/engines.sha256'))
+    outputs.dir(previewDir.map { it.dir('libs') })
+    doFirst {
+        commandLine 'python', 'verification/native.py', engine,
+            System.getProperty('java.home'), previewDir.get().asFile
+    }
+}
+preBuild.dependsOn bridge

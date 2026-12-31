@@ -1,0 +1,56 @@
+{
+  "commit": "a2a1e703c0edb03ba29944e529ccbf457742737b",
+  "tree": "5ba39b50aa0c72101c05931e211726e248c1a641",
+  "parents": [
+    "7f4870b5e245b99aea098750d42771d6e9f6ebcd"
+  ],
+  "author": {
+    "name": "Serge Pavlov",
+    "email": "sepavloff@gmail.com",
+    "time": "Tue Jul 14 17:57:04 2020 +0700"
+  },
+  "committer": {
+    "name": "Stephen Hines",
+    "email": "srhines@google.com",
+    "time": "Fri Dec 04 15:13:01 2020 -0800"
+  },
+  "message": "[Windows] Fix limit on command line size\n\nThis reapplies commit d4020ef7c474, reverted in ac0edc55887b because it\nbroke build of LLDB. This commit contains appropriate changes for LLDB.\nThe original commit message is below.\n\nDocumentation on CreateProcessW states that maximal size of command line\nis 32767 characters including ternimation null character. In the\nfunction llvm::sys::commandLineFitsWithinSystemLimits this limit was set\nto 32768. As a result if command line was exactly 32768 characters long,\na response file was not created and CreateProcessW was called with\ntoo long command line.\n\nDifferential Revision: https://reviews.llvm.org/D83772\n\n(cherry picked from commit dab898f9ab62275f55eb2a7e76ea0cd01696f68e)\nChange-Id: I9015798498acd48e331bdfa0f75b03549109ca87\n",
+  "tree_diff": [
+    {
+      "type": "modify",
+      "old_id": "3f5c637a5a34668c615f9212f32bee8348eeaf26",
+      "old_mode": 33188,
+      "old_path": "lldb/source/Host/windows/ProcessLauncherWindows.cpp",
+      "new_id": "0d6c0ce58225905124c91468bf393790eb2b4c03",
+      "new_mode": 33188,
+      "new_path": "lldb/source/Host/windows/ProcessLauncherWindows.cpp"
+    },
+    {
+      "type": "modify",
+      "old_id": "6b2315c5da8d0ff04a2ca9dff221013dcd6a677a",
+      "old_mode": 33188,
+      "old_path": "llvm/include/llvm/Support/Program.h",
+      "new_id": "e0850b2c34876058c33a1b086554496f3ee369d1",
+      "new_mode": 33188,
+      "new_path": "llvm/include/llvm/Support/Program.h"
+    },
+    {
+      "type": "modify",
+      "old_id": "0f54e59ee55b62cb4732dd4dc7743a28b8f1247c",
+      "old_mode": 33188,
+      "old_path": "llvm/lib/Support/Windows/Program.inc",
+      "new_id": "db0566877b872a80cc4b651909c03cf6cafc5a54",
+      "new_mode": 33188,
+      "new_path": "llvm/lib/Support/Windows/Program.inc"
+    },
+    {
+      "type": "modify",
+      "old_id": "1a1c8a4404e32b0e9850ae00402d379208d1aec3",
+      "old_mode": 33188,
+      "old_path": "llvm/unittests/Support/CommandLineTest.cpp",
+      "new_id": "a908c4a1deeae7b03517dfb3f6fa2293ed323f16",
+      "new_mode": 33188,
+      "new_path": "llvm/unittests/Support/CommandLineTest.cpp"
+    }
+  ]
+}

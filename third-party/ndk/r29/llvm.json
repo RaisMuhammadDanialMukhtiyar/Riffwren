@@ -1,0 +1,20 @@
+{
+  "commit": "5e96669f06077099aa41290cdb4c5e6fa0f59349",
+  "tree": "2ca691669dfeeaa67eed76a0c6f45fa94e76ec2a",
+  "parents": [
+    "664b187160dc951c2cea3b69f92decf358d8e75a",
+    "37f38d1f3276b62fba09462ab4807dce846c732d"
+  ],
+  "author": {
+    "name": "Pirama Arumuga Nainar",
+    "email": "pirama@google.com",
+    "time": "Thu Mar 13 16:23:52 2025 +0000"
+  },
+  "committer": {
+    "name": "Pirama Arumuga Nainar",
+    "email": "pirama@google.com",
+    "time": "Thu Mar 13 17:05:59 2025 +0000"
+  },
+  "message": "Merge remote-tracking branch \u0027goog/mirror-aosp-main\u0027 into merge-mirror-aosp-main\n\nMerge changes from aosp/main to goog/main.\nBug: 403135103\nTest: Presubmit\n\nChange-Id: Ibe6d78fcbe7d178e572a6b7c4afb9f6b561c786b\n",
+  "tree_diff": []
+}

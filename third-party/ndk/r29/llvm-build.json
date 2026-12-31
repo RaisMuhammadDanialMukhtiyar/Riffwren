@@ -1,0 +1,20 @@
+{
+  "commit": "1dab3288f660d43a6cb2479107e2b54b3ab0a2a1",
+  "tree": "9cf89bb8f12fb9e993e81d2ee2d43f2bc8819d53",
+  "parents": [
+    "d1c39456e1ca5a760791b98c85b711b131339d16",
+    "5cb8c03dab606f1ba94da43c8beb41bc1f41a0e2"
+  ],
+  "author": {
+    "name": "Android Build Coastguard Worker",
+    "email": "android-build-coastguard-worker@google.com",
+    "time": "Mon Aug 25 11:13:39 2025 -0700"
+  },
+  "committer": {
+    "name": "Android Build Coastguard Worker",
+    "email": "android-build-coastguard-worker@google.com",
+    "time": "Mon Aug 25 11:13:39 2025 -0700"
+  },
+  "message": "Merge cherrypicks of [\u0027googleplex-android-review.googlesource.com/35238204\u0027, \u0027googleplex-android-review.googlesource.com/35253029\u0027] into llvm-r563880-release.\n\nChange-Id: Ie88cf935912f65f4759281efaa4a8cd366a824da\n",
+  "tree_diff": []
+}

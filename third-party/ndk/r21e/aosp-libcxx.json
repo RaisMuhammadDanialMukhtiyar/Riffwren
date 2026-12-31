@@ -1,0 +1,20 @@
+{
+  "commit": "d73f343ced577c0f2f7c0380c01e7b52c7665e29",
+  "tree": "e8ef00039105fa37263b1a226d4e8968f180a833",
+  "parents": [
+    "b34f6003c407e0c91d08e5c4aacd07a32d3f03fa",
+    "eac1f7fef86a25165487db4a0280457fd358d971"
+  ],
+  "author": {
+    "name": "android-build-prod (mdb)",
+    "email": "android-build-team-robot@google.com",
+    "time": "Tue Mar 31 22:34:58 2020 +0000"
+  },
+  "committer": {
+    "name": "android-build-prod (mdb)",
+    "email": "android-build-team-robot@google.com",
+    "time": "Tue Mar 31 22:34:58 2020 +0000"
+  },
+  "message": "Merge cherrypicks of [1275206, 1275207, 1275375, 1275579, 1275580, 1275581, 1275582, 1275583, 1275584, 1275585, 1275586, 1275587, 1275588, 1275589, 1275398, 1275399, 1275223, 1275540, 1275541, 1275542, 1275435] into ndk-release-r21\n\nChange-Id: I193e3ed92c74a3a730b44490b43a583ff93dc5d3\n",
+  "tree_diff": []
+}

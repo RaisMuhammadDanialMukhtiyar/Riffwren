@@ -1,0 +1,20 @@
+{
+  "commit": "196e0661200bad5361340700fea67be12e1f1684",
+  "tree": "f0c079c150be9fc4d24e0270bf081615efc2aa47",
+  "parents": [
+    "36f1e46ea37f36ef18f274133392381b4d81cb62",
+    "f1252bf5fd3b6b09771f1d45667b1cbe69295fe9"
+  ],
+  "author": {
+    "name": "Android Build Coastguard Worker",
+    "email": "android-build-coastguard-worker@google.com",
+    "time": "Tue Sep 02 14:58:55 2025 -0700"
+  },
+  "committer": {
+    "name": "Gerrit Code Review",
+    "email": "noreply-gerritcodereview@google.com",
+    "time": "Tue Sep 02 14:58:55 2025 -0700"
+  },
+  "message": "Merge \"Merge cherrypicks of [\u0027android-review.googlesource.com/3753996\u0027, \u0027googleplex-android-review.googlesource.com/35135918\u0027, \u0027googleplex-android-review.googlesource.com/35376569\u0027] into ndk-r29-release.\" into ndk-r29-release",
+  "tree_diff": []
+}

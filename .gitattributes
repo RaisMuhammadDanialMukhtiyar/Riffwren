@@ -1,0 +1,23 @@
+* text=auto eol=lf
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.jar binary !eol
+
+*.ttf binary !eol
+*.png binary !eol
+*.mkv binary !eol
+*.mp4 binary !eol
+*.mp3 binary !eol
+*.flac binary !eol
+*.wav binary !eol
+*.webm binary !eol
+verification/media/* binary !eol
+
+# Preserve signed build inputs, upstream archives and original licence text byte for byte.
+*.aar binary !eol
+*.gz binary !eol
+app/src/main/assets/** -text !eol
+third-party/** -text !eol
+engines/** -text !eol
+dependencies/** -text !eol
+verification/analysis.sha256 -text !eol

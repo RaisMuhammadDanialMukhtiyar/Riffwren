@@ -1,0 +1,257 @@
+Additional runtime notices for Riffwren 0.1.18
+This supplement preserves the original notices and records the additional AndroidX libraries.
+AndroidX Core 1.6.0, Arch Core 2.1.0, Lifecycle 2.3.1 and VersionedParcelable 1.1.1 use Apache 2.0.
+See Apache-2.0.txt and the licence texts in this directory. Source JARs retain the complete source headers.
+
+Kotlin standard library, JVM and common code
+The collections code incorporates GWT work by Google. The unsigned arithmetic code incorporates Guava work.
+Kotlin’s JVM math implementation incorporates Boost code. The original licence is in Boost-1.0.txt.
+Excerpts from the upstream Kotlin licence index follow.
+
+ - Path: libraries/stdlib/src/kotlin/collections
+      - License: Apache 2 ([license/third_party/gwt_license.txt][gwt])
+      - Origin: Derived from GWT, (C) 2007-08 Google Inc.
+
+ - Path: libraries/stdlib/jvm/src/kotlin/util/UnsignedJVM.kt
+      - License: Apache 2 ([license/third_party/guava_license.txt][guava])
+      - Origin: Derived from Guava's UnsignedLongs, (C) 2011 The Guava Authors
+
+ - Path: libraries/stdlib/jvm/src/kotlin/util/MathJVM.kt
+      - License: Boost Software License 1.0 ([license/third_party/boost_LICENSE.txt][boost])
+      - Origin: Derived from boost special math functions, Copyright Eric Ford & Hubert Holin 2001.
+
+Original copyright lines and additional credits by source archive
+
+annotation-experimental-1.3.1-sources.jar
+Copyright 2019 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+
+annotation-jvm-1.9.1-sources.jar
+Copyright (C) 2013 The Android Open Source Project
+Copyright (C) 2014 The Android Open Source Project
+Copyright (C) 2015 The Android Open Source Project
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2020 The Android Open Source Project
+Copyright (C) 2021 The Android Open Source Project
+Copyright (C) 2022 The Android Open Source Project
+Copyright 2018 The Android Open Source Project
+Copyright 2019 The Android Open Source Project
+Copyright 2021 The Android Open Source Project
+Copyright 2023 The Android Open Source Project
+Copyright 2024 The Android Open Source Project
+
+annotations-23.0.0-sources.jar
+Copyright 2000-2020 JetBrains s.r.o.
+Copyright 2000-2021 JetBrains s.r.o.
+
+collection-1.2.0-sources.jar
+Copyright (C) 2019 The Android Open Source Project
+Copyright 2018 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+
+core-1.6.0-sources.jar
+Copyright (C) 2009 The Android Open Source Project
+Copyright (C) 2011 The Android Open Source Project
+Copyright (C) 2012 The Android Open Source Project
+Copyright (C) 2013 The Android Open Source Project
+Copyright (C) 2014 The Android Open Source Project
+Copyright (C) 2015 The Android Open Source Project
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2018 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+Copyright (C) 2021 The Android Open Source Project
+Copyright 2015 The Android Open Source Project
+Copyright 2017 The Android Open Source Project
+Copyright 2018 The Android Open Source Project
+Copyright 2019 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+Copyright 2021 The Android Open Source Project
+
+core-common-2.1.0-sources.jar
+Copyright 2018 The Android Open Source Project
+
+core-runtime-2.1.0-sources.jar
+Copyright (C) 2017 The Android Open Source Project
+
+exifinterface-1.3.6-sources.jar
+Copyright 2018 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+
+failureaccess-1.0.2-sources.jar
+Copyright (C) 2018 The Guava Authors
+
+guava-33.3.1-android-sources.jar
+/*
+   * This following method is a modified version of one found in
+   * http://gee.cs.oswego.edu/cgi-bin/viewcvs.cgi/jsr166/src/test/tck/AbstractExecutorServiceTest.java?revision=1.30
+   * which contained the following notice:
+   *
+   * Written by Doug Lea with assistance from members of JCP JSR-166 Expert Group and released to
+   * the public domain, as explained at http://creativecommons.org/publicdomain/zero/1.0/
+   *
+   * Other contributors include Andrew Wright, Jeffrey Hayes, Pat Fisher, Mike Judd.
+   */
+/*
+   * This method was rewritten in Java from an intermediate step of the Murmur hash function in
+   * http://code.google.com/p/smhasher/source/browse/trunk/MurmurHash3.cpp, which contained the
+   * following header:
+   *
+   * MurmurHash3 was written by Austin Appleby, and is placed in the public domain. The author
+   * hereby disclaims copyright to this source code.
+   */
+/*
+   * This method was written by Doug Lea with assistance from members of JCP JSR-166 Expert Group
+   * and released to the public domain, as explained at
+   * http://creativecommons.org/licenses/publicdomain
+   *
+   * As of 2010/06/11, this method is identical to the (package private) hash method in OpenJDK 7's
+   * java.util.HashMap class.
+   */
+/*
+ * Written by Doug Lea with assistance from members of JCP JSR-166
+ * Expert Group and released to the public domain, as explained at
+ * http://creativecommons.org/publicdomain/zero/1.0/
+ */
+Copyright (C) 2005 The Guava Authors
+Copyright (C) 2006 The Guava Authors
+Copyright (C) 2007 The Guava Authors
+Copyright (C) 2008 The Guava Authors
+Copyright (C) 2009 The Guava Authors
+Copyright (C) 2010 The Guava Authors
+Copyright (C) 2011 The Guava Authors
+Copyright (C) 2011 The Guava Authors.
+Copyright (C) 2012 The Guava Authors
+Copyright (C) 2013 The Guava Authors
+Copyright (C) 2014 The Guava Authors
+Copyright (C) 2015 The Guava Authors
+Copyright (C) 2016 The Guava Authors
+Copyright (C) 2017 The Guava Authors
+Copyright (C) 2018 The Guava Authors
+Copyright (C) 2019 The Guava Authors
+Copyright (C) 2020 The Guava Authors
+Copyright (C) 2021 The Guava Authors
+Copyright (C) 2023 The Guava Authors
+Copyright (C) 2024 The Guava Authors
+Copyright 2011 Google Inc. All Rights Reserved.
+Copyright 2019 The Guava Authors
+
+kotlin-stdlib-2.0.21-sources.jar
+Copyright 2007 Google Inc.
+Copyright 2010-2015 JetBrains s.r.o.
+Copyright 2010-2016 JetBrains s.r.o.
+Copyright 2010-2017 JetBrains s.r.o.
+Copyright 2010-2018 JetBrains s.r.o. Use of this source code is governed by the Apache 2.0 license
+Copyright 2010-2018 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2010-2019 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2010-2020 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2010-2021 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2010-2022 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2010-2023 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2010-2024 JetBrains s.r.o. and Kotlin Programming Language contributors.
+Copyright 2011 The Guava Authors
+Copyright Eric Ford & Hubert Holin 2001.
+
+lifecycle-common-2.3.1-sources.jar
+Copyright (C) 2017 The Android Open Source Project
+Copyright 2018 The Android Open Source Project
+
+lifecycle-livedata-core-2.3.1-sources.jar
+Copyright (C) 2017 The Android Open Source Project
+
+lifecycle-runtime-2.3.1-sources.jar
+Copyright (C) 2017 The Android Open Source Project
+Copyright 2019 The Android Open Source Project
+
+media3-common-1.11.1-sources.jar
+Copyright (C) 2010 Bill Cox, Sonic Library
+Copyright (C) 2014 The Android Open Source Project
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2018 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+Copyright (C) 2020 The Android Open Source Project
+Copyright (C) 2021 The Android Open Source Project
+Copyright (C) 2022 The Android Open Source Project
+Copyright (C) 2023 The Android Open Source Project
+Copyright (C) 2024 The Android Open Source Project
+Copyright (C) 2026 The Android Open Source Project
+Copyright 2017 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+Copyright 2021 The Android Open Source Project
+Copyright 2022 The Android Open Source Project
+Copyright 2023 The Android Open Source Project
+Copyright 2024 The Android Open Source Project
+Copyright 2025 The Android Open Source Project
+Copyright 2026 The Android Open Source Project
+
+media3-container-1.11.1-sources.jar
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+Copyright (C) 2020 The Android Open Source Project
+Copyright (C) 2023 The Android Open Source Project
+Copyright 2023 The Android Open Source Project
+Copyright 2024 The Android Open Source Project
+Copyright 2025 The Android Open Source Project
+
+media3-database-1.11.1-sources.jar
+Copyright (C) 2018 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+
+media3-datasource-1.11.1-sources.jar
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2018 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+Copyright (C) 2021 The Android Open Source Project
+Copyright (C) 2023 The Android Open Source Project
+Copyright 2021 The Android Open Source Project
+Copyright 2023 The Android Open Source Project
+Copyright 2024 The Android Open Source Project
+
+media3-decoder-1.11.1-sources.jar
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+
+media3-exoplayer-1.11.1-sources.jar
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2018 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+Copyright (C) 2020 The Android Open Source Project
+Copyright (C) 2021 The Android Open Source Project
+Copyright (C) 2022 The Android Open Source Project
+Copyright (C) 2023 The Android Open Source Project
+Copyright (C) 2024 The Android Open Source Project
+Copyright (C) 2025 The Android Open Source Project
+Copyright (C) 2026 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+Copyright 2021 The Android Open Source Project
+Copyright 2023 The Android Open Source Project
+Copyright 2024 The Android Open Source Project
+Copyright 2025 The Android Open Source Project
+Copyright 2026 The Android Open Source Project
+
+media3-extractor-1.11.1-sources.jar
+Copyright (C) 2016 The Android Open Source Project
+Copyright (C) 2017 The Android Open Source Project
+Copyright (C) 2018 The Android Open Source Project
+Copyright (C) 2019 The Android Open Source Project
+Copyright (C) 2020 The Android Open Source Project
+Copyright 2020 The Android Open Source Project
+Copyright 2021 The Android Open Source Project
+Copyright 2022 The Android Open Source Project
+Copyright 2023 The Android Open Source Project
+Copyright 2024 The Android Open Source Project
+Copyright 2025 The Android Open Source Project
+Copyright 2026 The Android Open Source Project
+
+versionedparcelable-1.1.1-sources.jar
+Copyright 2018 The Android Open Source Project
+
+Embedded upstream document JVM-809fa1ed2145.txt
+annotation-jvm-1.9.1.jar/META-INF/androidx/annotation/annotation/LICENSE.txt
+annotation-jvm-1.9.1-sources.jar/META-INF/androidx/annotation/annotation/LICENSE.txt
+
